@@ -11,6 +11,7 @@ export const qwezeyEslintConfig = defineConfig(
   {
     linterOptions: {noInlineConfig: true},
     rules: {
+      'no-console': 'warn',
       'no-warning-comments': ['warn', {terms: ['todo'], location: 'start'}],
       '@typescript-eslint/no-unnecessary-condition': 'warn',
       '@typescript-eslint/consistent-type-assertions': [
